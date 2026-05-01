@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahul Satpathy — Software Engineer</title>
+  <meta name="description" content="Rahul Satpathy — CS Undergrad at SOA University building scalable systems with Java & Python. Aspiring Google Engineer from Bhubaneswar." />
+  <meta property="og:title" content="Rahul Satpathy — Software Engineer" />
+  <meta property="og:description" content="Building scalable systems with Java, Python, React. Aspiring Google Engineer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-left">
+      <span class="nav-name">Rahul Satpathy</span>
+    </div>
+    <div class="nav-center">
+      <div class="nav-dot" id="navDot"></div>
+      <a href="#about" class="nav-link" id="nav-about">About</a>
+      <a href="#projects" class="nav-link" id="nav-projects">Projects</a>
+      <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <span class="nav-location">Bhubaneswar</span>
+      <span class="nav-separator">✦</span>
+      <span class="nav-time" id="navTime"></span>
+    </div>
+  </nav>
+
+  <!-- Grid Lines -->
+  <div class="grid-overlay" aria-hidden="true">
+    <div class="grid-line"></div>
+    <div class="grid-line"></div>
+    <div class="grid-line"></div>
+    <div class="grid-line"></div>
+    <div class="grid-line"></div>
+    <div class="grid-line"></div>
+    <div class="grid-line"></div>
+    <div class="grid-line"></div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <div class="hero-top">
+        <div class="asterisk-wrap">
+          <span class="asterisk" id="asterisk">✦</span>
+        </div>
+        <h1 class="hero-headline" id="heroHeadline">
+          <span class="split-text">I'm Rahul Satpathy</span>
+        </h1>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-tagline">
+          <p class="tagline-text" id="taglineText">
+            I don't just write code—I architect systems that scale, pipelines that learn, and infrastructure that holds under pressure. Ready to solve problems that matter? Let's build it together.
+          </p>
+        </div>
+        <div class="hero-big-text">
+          <span class="big-word" id="bigWord1">A systems</span>
+          <span class="big-word" id="bigWord2">engineer</span>
+        </div>
+      </div>
+
+      <div class="hero-footer">
+        <span class="hero-scroll-label">Featured work</span>
+        <div class="scroll-indicator">
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Python</span><span class="dot">·</span>
+      <span>Java</span><span class="dot">·</span>
+      <span>React 18</span><span class="dot">·</span>
+      <span>Node.js</span><span class="dot">·</span>
+      <span>Supabase</span><span class="dot">·</span>
+      <span>AWS EC2 · S3 · IAM</span><span class="dot">·</span>
+      <span>NumPy · Pandas</span><span class="dot">·</span>
+      <span>SQL</span><span class="dot">·</span>
+      <span>Docker</span><span class="dot">·</span>
+      <span>REST APIs</span><span class="dot">·</span>
+      <span>Python</span><span class="dot">·</span>
+      <span>Java</span><span class="dot">·</span>
+      <span>React 18</span><span class="dot">·</span>
+      <span>Node.js</span><span class="dot">·</span>
+      <span>Supabase</span><span class="dot">·</span>
+      <span>AWS EC2 · S3 · IAM</span><span class="dot">·</span>
+      <span>NumPy · Pandas</span><span class="dot">·</span>
+      <span>SQL</span><span class="dot">·</span>
+      <span>Docker</span><span class="dot">·</span>
+      <span>REST APIs</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <div class="section-header">
+      <span class="section-label">SELECTED WORK</span>
+    </div>
+
+    <!-- Project 01 — Attendance Tracker Pro -->
+    <article class="project-card" id="proj-1" data-index="01">
+      <div class="project-card-inner">
+        <div class="project-meta">
+          <div class="project-number">01</div>
+          <div class="project-tags">
+            <span class="tag">REACT 18</span>
+            <span class="tag">SUPABASE</span>
+            <span class="tag">REAL-TIME</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <div class="project-text">
+            <h2 class="project-title">Attendance<br>Tracker Pro</h2>
+            <p class="project-desc">Full-stack attendance system with real-time sync across devices using Supabase WebSockets. Implemented holiday/weekend exclusion logic to fix a 12% manual-calculation error baseline. 100+ monthly active users from local schools.</p>
+            <div class="project-links">
+              <a href="https://attendance-tracker-pro-delta.vercel.app" target="_blank" rel="noopener" class="project-link" id="proj-1-link">
+                View Live <span class="arrow">↗</span>
+              </a>
+              <a href="https://github.com/razz0520/attendance-tracker-pro" target="_blank" rel="noopener" class="project-link ghost" id="proj-1-github">
+                GitHub <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+          <div class="project-visual">
+            <div class="project-image-wrap">
+              <div class="project-image proj-img-1">
+                <div class="img-overlay">
+                  <span class="explore-label">Explore</span>
+                </div>
+                <div class="code-preview">
+                  <div class="code-line"><span class="kw">const</span> tracker = <span class="fn">createTracker</span>({</div>
+                  <div class="code-line indent"><span class="str">realtime</span>: <span class="bool">true</span>,</div>
+                  <div class="code-line indent"><span class="str">sync</span>: <span class="str">'websocket'</span>,</div>
+                  <div class="code-line indent"><span class="str">users</span>: <span class="num">100</span><span class="op">+</span></div>
+                  <div class="code-line">});</div>
+                  <div class="code-line comment">// 12% error baseline fixed</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 02 — AI-Driven Data Pipeline -->
+    <article class="project-card" id="proj-2" data-index="02">
+      <div class="project-card-inner">
+        <div class="project-meta">
+          <div class="project-number">02</div>
+          <div class="project-tags">
+            <span class="tag">PYTHON</span>
+            <span class="tag">NUMPY</span>
+            <span class="tag">ML</span>
+          </div>
+        </div>
+        <div class="project-content reversed">
+          <div class="project-visual">
+            <div class="project-image-wrap">
+              <div class="project-image proj-img-2">
+                <div class="img-overlay">
+                  <span class="explore-label">Explore</span>
+                </div>
+                <div class="pipeline-viz">
+                  <div class="pipeline-step active">RAW DATA</div>
+                  <div class="pipeline-arrow">→</div>
+                  <div class="pipeline-step">CLEAN</div>
+                  <div class="pipeline-arrow">→</div>
+                  <div class="pipeline-step">NORMALIZE</div>
+                  <div class="pipeline-arrow">→</div>
+                  <div class="pipeline-step accent">ML READY</div>
+                  <div class="pipeline-metric">60% faster preprocessing</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-text">
+            <h2 class="project-title">AI-Driven<br>Data Pipeline</h2>
+            <p class="project-desc">NumPy-vectorized cleaning and normalization pipeline that cut preprocessing runtime by 60% over a Pandas-only baseline. Generates EDA visualizations (distributions, correlations) for downstream ML model selection with custom validation rules.</p>
+            <div class="project-links">
+              <a href="https://github.com/razz0520" target="_blank" rel="noopener" class="project-link" id="proj-2-github">
+                GitHub <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 03 — AWS Deployment Automation -->
+    <article class="project-card" id="proj-3" data-index="03">
+      <div class="project-card-inner">
+        <div class="project-meta">
+          <div class="project-number">03</div>
+          <div class="project-tags">
+            <span class="tag">AWS</span>
+            <span class="tag">IAM</span>
+            <span class="tag">EC2</span>
+            <span class="tag">S3</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <div class="project-text">
+            <h2 class="project-title">Scalable AWS<br>Deployment</h2>
+            <p class="project-desc">Automated secure static hosting by scripting AWS IAM roles (least-privilege), EC2 SSH config, and S3 bucket setup. Reduced deployment steps from 8 to 2. Configured security groups and IAM policies to block unauthorized access — tested against common misconfigurations.</p>
+            <div class="project-links">
+              <a href="https://github.com/razz0520/aws-cloud-static-hosting" target="_blank" rel="noopener" class="project-link" id="proj-3-github">
+                GitHub <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+          <div class="project-visual">
+            <div class="project-image-wrap">
+              <div class="project-image proj-img-3">
+                <div class="img-overlay">
+                  <span class="explore-label">Explore</span>
+                </div>
+                <div class="aws-viz">
+                  <div class="aws-node">IAM Role</div>
+                  <div class="aws-conn"></div>
+                  <div class="aws-node">EC2</div>
+                  <div class="aws-conn"></div>
+                  <div class="aws-node accent">S3 Bucket</div>
+                  <div class="aws-steps">8 steps → 2 steps</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 04 — Bus Reservation System -->
+    <article class="project-card" id="proj-4" data-index="04">
+      <div class="project-card-inner">
+        <div class="project-meta">
+          <div class="project-number">04</div>
+          <div class="project-tags">
+            <span class="tag">JAVA</span>
+            <span class="tag">JDBC</span>
+            <span class="tag">MYSQL</span>
+            <span class="tag">JUNIT</span>
+          </div>
+        </div>
+        <div class="project-content reversed">
+          <div class="project-visual">
+            <div class="project-image-wrap">
+              <div class="project-image proj-img-4">
+                <div class="img-overlay">
+                  <span class="explore-label">Explore</span>
+                </div>
+                <div class="java-viz">
+                  <div class="java-class">BookingService.java</div>
+                  <div class="java-method">+ createBooking()</div>
+                  <div class="java-method">+ cancelBooking()</div>
+                  <div class="java-method">+ validateSeat()</div>
+                  <div class="java-badge">85%+ Test Coverage</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-text">
+            <h2 class="project-title">Bus Reservation<br>System</h2>
+            <p class="project-desc">End-to-end Java seat booking with full CRUD and data validation via JDBC against a normalized MySQL schema. Comprehensive JUnit test suites covering booking, cancellation, and edge cases — achieving 85%+ code coverage for production confidence.</p>
+            <div class="project-links">
+              <a href="https://github.com/razz0520/Bus-Reservation-System-JDBC" target="_blank" rel="noopener" class="project-link" id="proj-4-github">
+                GitHub <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 05 — MLOps Signal Pipeline -->
+    <article class="project-card" id="proj-5" data-index="05">
+      <div class="project-card-inner">
+        <div class="project-meta">
+          <div class="project-number">05</div>
+          <div class="project-tags">
+            <span class="tag">MLOPS</span>
+            <span class="tag">PYTHON</span>
+            <span class="tag">SIGNAL</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <div class="project-text">
+            <h2 class="project-title">MLOps Signal<br>Pipeline</h2>
+            <p class="project-desc">Production-grade ML signal processing pipeline with end-to-end orchestration. Designed for reliability and reproducibility with automated model versioning and deployment workflows — bridging the gap between data science experiments and production systems.</p>
+            <div class="project-links">
+              <a href="https://github.com/razz0520/mlops-signal-pipeline" target="_blank" rel="noopener" class="project-link" id="proj-5-github">
+                GitHub <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+          <div class="project-visual">
+            <div class="project-image-wrap">
+              <div class="project-image proj-img-5">
+                <div class="img-overlay">
+                  <span class="explore-label">Explore</span>
+                </div>
+                <div class="mlops-viz">
+                  <div class="mlops-stage">Ingest</div>
+                  <div class="mlops-flow">↓</div>
+                  <div class="mlops-stage">Process</div>
+                  <div class="mlops-flow">↓</div>
+                  <div class="mlops-stage">Train</div>
+                  <div class="mlops-flow">↓</div>
+                  <div class="mlops-stage accent">Deploy</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-header">
+        <span class="section-label">ABOUT ME</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-text-col">
+          <h2 class="about-headline reveal-text">
+            CS Undergrad building systems<br>that actually work at scale.
+          </h2>
+          <p class="about-bio reveal-text">
+            I'm Rahul Satpathy, a Computer Science & IT student at SOA University (Bhubaneswar, expected 2028). My career narrative is clear: I don't stop at writing code that runs — I engineer systems that hold under production pressure, data pipelines that surface real insights, and infrastructure that deploys in two steps instead of eight.
+          </p>
+          <p class="about-bio reveal-text">
+            I completed JP Morgan Chase's Advanced SE Program, implementing Java financial data-processing components and surviving production code reviews. That experience crystallized my goal: engineering at Google's scale.
+          </p>
+        </div>
+        <div class="about-skills-col">
+          <div class="skills-table">
+            <div class="skills-row reveal-text">
+              <span class="skills-cat">Languages</span>
+              <span class="skills-val">Python, Java, C, SQL</span>
+            </div>
+            <div class="skills-row reveal-text">
+              <span class="skills-cat">Frontend</span>
+              <span class="skills-val">React 18, Node.js, Tailwind</span>
+            </div>
+            <div class="skills-row reveal-text">
+              <span class="skills-cat">Backend</span>
+              <span class="skills-val">Supabase, PostgreSQL, WebSockets, REST APIs</span>
+            </div>
+            <div class="skills-row reveal-text">
+              <span class="skills-cat">Cloud</span>
+              <span class="skills-val">AWS EC2, S3, IAM, Linux Bash</span>
+            </div>
+            <div class="skills-row reveal-text">
+              <span class="skills-cat">Data & ML</span>
+              <span class="skills-val">NumPy, Pandas, Matplotlib, EDA, Recharts</span>
+            </div>
+            <div class="skills-row reveal-text">
+              <span class="skills-cat">Testing</span>
+              <span class="skills-val">JUnit, Git, Vercel</span>
+            </div>
+          </div>
+
+          <div class="experience-table">
+            <div class="exp-row reveal-text">
+              <span class="exp-year">2024</span>
+              <div class="exp-content">
+                <span class="exp-role">Advanced SE Virtual Program</span>
+                <span class="exp-company">JP Morgan Chase</span>
+              </div>
+            </div>
+            <div class="exp-row reveal-text">
+              <span class="exp-year">2024</span>
+              <div class="exp-content">
+                <span class="exp-role">Board Qualifications</span>
+                <span class="exp-company">Class XII: 82.5% · Class X: 92.6% — JAC Board</span>
+              </div>
+            </div>
+            <div class="exp-row reveal-text">
+              <span class="exp-year">2024→</span>
+              <div class="exp-content">
+                <span class="exp-role">B.Tech Computer Science & IT</span>
+                <span class="exp-company">SOA University, Bhubaneswar (Exp. 2028)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <span class="section-label">GET IN TOUCH</span>
+      <div class="contact-headline-wrap">
+        <h2 class="contact-headline">
+          <span class="ch-line">Let's build</span>
+          <span class="ch-line">something</span>
+          <span class="ch-line accent-text">that scales.</span>
+        </h2>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:rahulsatpathy003@gmail.com" class="contact-email" id="contact-email">
+          rahulsatpathy003@gmail.com
+          <span class="email-arrow">↗</span>
+        </a>
+        <div class="contact-socials">
+          <a href="https://github.com/razz0520" target="_blank" rel="noopener" class="social-link" id="social-github">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" id="social-linkedin">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-left">
+      <span>© 2025 Rahul Satpathy</span>
+    </div>
+    <div class="footer-right">
+      <span>Built with precision. Deployed with intent.</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
